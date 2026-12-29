@@ -19,7 +19,7 @@ npx -y skills add Stason1985/price-tracker
 - CLI: `python3 skills/price-tracker/scripts/price-tracker.py --help`
 - Оффлайн-демо: `python3 skills/price-tracker/scripts/price-tracker.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp`
-- npm: `npx -y price-tracker-spru`
+- npm: `npx -y @szhmi/price-tracker-spru` (имя без области `price-tracker-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
