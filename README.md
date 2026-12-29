@@ -21,6 +21,12 @@ npx -y skills add Stason1985/price-tracker
 - MCP: `https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp`
 - npm: `npx -y price-tracker-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `price_tracker_run, price_tracker_demo, price_tracker_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
