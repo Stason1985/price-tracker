@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "name": "price-tracker",
+  "description": "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check.",
+  "servers": [
+    {
+      "name": "io.github.Stason1985/price-tracker",
+      "description": "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check.",
+      "version": "0.1.0",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "price-tracker-spru",
+          "version": "0.1.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp"
+        }
+      ]
+    }
+  ]
+}

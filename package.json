@@ -1,0 +1,40 @@
+{
+  "name": "price-tracker-spru",
+  "version": "0.1.0",
+  "description": "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "price-tracker",
+    "price",
+    "tracking",
+    "history",
+    "цены",
+    "мониторинг",
+    "изменение",
+    "скачки"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/price-tracker.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "price-tracker-spru": "skills/price-tracker/scripts/price-tracker.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/price-tracker"
+}

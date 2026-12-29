@@ -1,0 +1,24 @@
+{
+  "name": "price-tracker",
+  "version": "0.1.0",
+  "description": "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/price-tracker",
+  "license": "MIT",
+  "keywords": [
+    "price-tracker",
+    "price",
+    "tracking",
+    "history",
+    "цены",
+    "мониторинг",
+    "изменение",
+    "скачки"
+  ],
+  "skills": [
+    "./skills/price-tracker"
+  ]
+}
